@@ -1,0 +1,12 @@
+{
+    "id": "rebind-aim",
+    "title": "Rebind Aim",
+    "version": "1.0.0",
+    "description": "Allows you to rebind the aim key to your preferred key.",
+    "author": "2767mr",
+    "plugin": "plugin.js",
+    "tags": ["QoL"],
+    "dependencies": {
+        "input-api": "^1.0.2"
+    }
+}
